@@ -1,0 +1,22 @@
+﻿# Node / JS
+node_modules/
+dist/
+build/
+.cache/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+android/
+ios/
+
+# Environment
+.env
+.env.*.local
+client/.env
+server/.env
+
+# System / Editor
+.vscode/
+.DS_Store
+Thumbs.db
